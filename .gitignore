@@ -8,16 +8,9 @@ build/
 NODESHARE/
 *.zip
 *.log
-.DS_Store
-
-node_modules/
-dist/
-build/
-.env
-.env.*
-!.env.example
-* - Copy/
-NODESHARE/
-*.zip
-*.log
+*.pem
+*.key
+*.pptx
+*.tex
+backend/build_nodeshare_ppt.py
 .DS_Store
