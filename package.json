@@ -1,0 +1,15 @@
+{
+  "name": "nodeshare-decentralized-cloud-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NodeShare - Decentralized Cloud Computing Marketplace (React + Vite + Tailwind + Express)",
+  "scripts": {
+    "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"purple,cyan\" \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "start": "concurrently -n \"BACKEND,FRONTEND\" -c \"purple,cyan\" \"npm run start --prefix backend\" \"npm run dev --prefix frontend\"",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
